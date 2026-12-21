@@ -73,24 +73,24 @@ public class PortalSummonHandler {
                 double ringY = Math.sin(angle) * 1.6D + 2.1D;
                 double wx = cx + ringX * Math.cos(rotation);
                 double wz = cz + ringX * Math.sin(rotation);
-                level.sendParticles(ParticleTypes.SQUID_INK, true, wx, cy + ringY, wz,
+                level.sendParticles(ParticleTypes.SQUID_INK, wx, cy + ringY, wz,
                         1, 0.02D, 0.02D, 0.02D, 0.0D);
                 if (i % 3 == 0) {
-                    level.sendParticles(ParticleTypes.PORTAL, true, wx, cy + ringY, wz,
+                    level.sendParticles(ParticleTypes.PORTAL, wx, cy + ringY, wz,
                             2, 0.1D, 0.1D, 0.1D, 0.05D);
                 }
             }
 
             for (int i = 0; i < 12; i++) {
                 double angle = i * (Math.PI * 2.0D / 12.0D) - rotation;
-                level.sendParticles(ParticleTypes.SQUID_INK, true,
+                level.sendParticles(ParticleTypes.SQUID_INK,
                         cx + Math.cos(angle) * 2.3D, cy + 0.1D, cz + Math.sin(angle) * 2.3D,
                         1, 0.0D, 0.0D, 0.0D, 0.0D);
             }
 
-            level.sendParticles(ParticleTypes.PORTAL, true, cx, cy + 2.1D, cz,
+            level.sendParticles(ParticleTypes.PORTAL, cx, cy + 2.1D, cz,
                     8, 0.6D, 1.2D, 0.6D, 0.15D);
-            level.sendParticles(ParticleTypes.SQUID_INK, true, cx, cy + 2.1D, cz,
+            level.sendParticles(ParticleTypes.SQUID_INK, cx, cy + 2.1D, cz,
                     2, 0.4D, 1.0D, 0.4D, 0.01D);
         }
 
@@ -113,8 +113,8 @@ public class PortalSummonHandler {
             level.addFreshEntity(boss);
 
             level.playSound(null, pos, ModSounds.SKIBIDI_DANCE.get(), SoundSource.RECORDS, 2.0F, 1.0F);
-            level.sendParticles(ParticleTypes.EXPLOSION, true, x, y + 1.0D, z, 3, 1.0D, 1.0D, 1.0D, 0.0D);
-            level.sendParticles(ParticleTypes.SQUID_INK, true, x, y + 2.0D, z, 60, 1.5D, 2.0D, 1.5D, 0.05D);
+            level.sendParticles(ParticleTypes.EXPLOSION, x, y + 1.0D, z, 3, 1.0D, 1.0D, 1.0D, 0.0D);
+            level.sendParticles(ParticleTypes.SQUID_INK, x, y + 2.0D, z, 60, 1.5D, 2.0D, 1.5D, 0.05D);
         }
     }
 }
