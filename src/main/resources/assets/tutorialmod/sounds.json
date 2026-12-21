@@ -42,9 +42,7 @@
         "stream": true
       }
     ]
-  }
-}
-{
+  },
   "portal_music": {
     "category": "record",
     "subtitle": "subtitles.tutorialmod.portal_music",
