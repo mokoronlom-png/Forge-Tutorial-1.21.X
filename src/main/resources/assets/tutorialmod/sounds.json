@@ -44,3 +44,25 @@
     ]
   }
 }
+{
+  "portal_music": {
+    "category": "record",
+    "subtitle": "subtitles.tutorialmod.portal_music",
+    "sounds": [
+      {
+        "name": "tutorialmod:portal_music",
+        "stream": true
+      }
+    ]
+  },
+  "skibidi_dance": {
+    "category": "record",
+    "subtitle": "subtitles.tutorialmod.skibidi_dance",
+    "sounds": [
+      {
+        "name": "tutorialmod:skibidi_dance",
+        "stream": true
+      }
+    ]
+  }
+}
