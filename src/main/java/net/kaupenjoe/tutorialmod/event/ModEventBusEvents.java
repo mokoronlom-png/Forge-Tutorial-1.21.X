@@ -4,6 +4,7 @@ import net.kaupenjoe.tutorialmod.TutorialMod;
 import net.kaupenjoe.tutorialmod.entity.ModEntities;
 import net.kaupenjoe.tutorialmod.entity.client.TomahawkProjectileModel;
 import net.kaupenjoe.tutorialmod.entity.client.TriceratopsModel;
+import net.kaupenjoe.tutorialmod.entity.custom.SkibidiZombieEntity;
 import net.kaupenjoe.tutorialmod.entity.custom.TriceratopsEntity;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.animal.Animal;
@@ -25,6 +26,7 @@ public class ModEventBusEvents {
     @SubscribeEvent
     public static void registerAttributes(EntityAttributeCreationEvent event) {
         event.put(ModEntities.TRICERATOPS.get(), TriceratopsEntity.createAttributes().build());
+        event.put(ModEntities.SKIBIDI_ZOMBIE.get(), SkibidiZombieEntity.createAttributes().build());
     }
 
     @SubscribeEvent
