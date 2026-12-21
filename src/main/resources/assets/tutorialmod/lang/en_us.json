@@ -38,6 +38,7 @@
   "item.tutorialmod.tomahawk": "Tomahawk",
 
   "item.tutorialmod.radiation_staff": "Radiation Staff",
+  "item.tutorialmod.skibidi_caller": "Skibidi Caller",
 
 
   "block.tutorialmod.alexandrite_block": "Block of Alexandrite",
@@ -107,10 +108,15 @@
   "tooltip.tutorialmod.chisel": "Press §eShift§r for more Information!",
 
   "tooltip.tutorialmod.kohlrabi": "This tastes GREAT!",
+  "tooltip.tutorialmod.skibidi_caller": "Use on a block to summon the Skibidi Boss",
 
   "trim_pattern.tutorialmod.kaupen": "Kaupen Armor Trim",
   "trim_material.tutorialmod.alexandrite": "Alexandrite Material",
 
   "entity.tutorialmod.triceratops": "Triceratops",
-  "entity.tutorialmod.tomahawk": "Tomahawk"
+  "entity.tutorialmod.tomahawk": "Tomahawk",
+  "entity.tutorialmod.skibidi_zombie": "Skibidi Zombie",
+
+  "subtitles.tutorialmod.portal_music": "Portal music plays",
+  "subtitles.tutorialmod.skibidi_dance": "Skibidi dance music plays"
 }
