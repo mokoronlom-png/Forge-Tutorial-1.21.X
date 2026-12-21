@@ -1,6 +1,5 @@
 package net.kaupenjoe.tutorialmod.item;
 
-import com.jcraft.jorbis.Block;
 import net.kaupenjoe.tutorialmod.TutorialMod;
 import net.kaupenjoe.tutorialmod.block.ModBlocks;
 import net.kaupenjoe.tutorialmod.entity.ModEntities;
@@ -98,6 +97,9 @@ public class ModItems {
 
     public static final RegistryObject<Item> RADIATION_STAFF = registerItem("radiation_staff",
             (properties) -> new Item(properties.stacksTo(1)));
+
+    public static final RegistryObject<Item> SKIBIDI_CALLER = registerItem("skibidi_caller",
+            (properties) -> new SkibidiCallerItem(properties.stacksTo(1).rarity(Rarity.EPIC)));
 
     public static RegistryObject<Item> registerItem(String name, Function<Item.Properties, Item> function) {
         return ModItems.ITEMS.register(name, () -> function.apply(new Item.Properties()
