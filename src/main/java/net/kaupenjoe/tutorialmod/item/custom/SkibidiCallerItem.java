@@ -24,17 +24,18 @@ public class SkibidiCallerItem extends Item {
     public InteractionResult useOn(UseOnContext context) {
         Level level = context.getLevel();
         BlockPos spawnPos = context.getClickedPos().relative(context.getClickedFace());
+        ItemStack stack = context.getItemInHand();
 
         if (level instanceof ServerLevel serverLevel) {
             Player player = context.getPlayer();
-            if (player != null && player.getCooldowns().isOnCooldown(this)) {
+            if (player != null && player.getCooldowns().isOnCooldown(stack)) {
                 return InteractionResult.FAIL;
             }
 
             PortalSummonHandler.startSummon(serverLevel, spawnPos);
 
             if (player != null) {
-                player.getCooldowns().addCooldown(this, 200);
+                player.getCooldowns().addCooldown(stack, 200);
             }
             return InteractionResult.CONSUME;
         }
