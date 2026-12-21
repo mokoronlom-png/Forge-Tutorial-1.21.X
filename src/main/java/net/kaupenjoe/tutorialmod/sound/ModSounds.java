@@ -32,7 +32,8 @@ public class ModSounds {
     public static final ResourceKey<JukeboxSong> BAR_BRAWL_KEY = ResourceKey.create(Registries.JUKEBOX_SONG,
             ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID, "bar_brawl"));
 
-
+    public static final RegistryObject<SoundEvent> PORTAL_MUSIC = registerSoundEvent("portal_music");
+    public static final RegistryObject<SoundEvent> SKIBIDI_DANCE = registerSoundEvent("skibidi_dance");
 
     private static RegistryObject<SoundEvent> registerSoundEvent(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(TutorialMod.MOD_ID, name)));
